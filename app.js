@@ -1,3 +1,4 @@
+//  java script file edit and green graph 
 let para = document.querySelector("p");
 
 
